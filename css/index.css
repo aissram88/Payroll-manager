@@ -1,0 +1,134 @@
+/*styling for body*/
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/*Styling for navbar*/
+.navbar{
+    background-color:rgb(129, 56, 136);
+}
+.navbar-brand{
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 23px;
+}
+.navbar-brand:hover{
+    color: #fffdda;
+}
+
+/*Styling for horizontal line*/
+hr{
+    border: 2px solid #e44c4c;
+    padding: 0;
+    margin: 0;
+}
+/*Styling for main row*/
+.row-main{
+    padding: 40px 20px 40px 20px;
+    background-color: #e4ddbf;
+}
+
+.input-field, .output-field{
+    background-color: #fffcf7;
+    border-radius: 15px;
+    padding: 25px 20px 25px 20px;
+}
+
+h1,h2{
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/*styling for section header*/
+.step-badge {
+    width: 24px;
+    height: 24px;
+    background-color: #fdf0d5; /* Soft cream/yellow background */
+    color: #d4a359;            /* Warm gold text */
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 6px;        /* Use 50% if you want a perfect circle */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+}
+
+.step-title {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #2f3e3b;
+    margin-right: 12px;
+    white-space: nowrap;       /* Keeps the text on one line */
+}
+
+.step-line {
+    flex-grow: 1;              /* Makes the line fill the remaining space */
+    height: 1px;
+    background-color: #e5e0d5; /* Subtle beige line */
+}
+
+/*Styling calculate button*/
+.cal-button{
+    background-color:rgb(70, 19, 75);
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px 5px 15px;
+    margin-right: 15px;
+    border-color: none;
+    border-style: none;
+}
+
+.clear-button{
+    border:1px solid rgb(122, 122, 122);
+    background-color: #e5e0d5;
+    border-radius: 5px;
+}
+/*Styling payslip filed*/
+.output-field{
+    padding: 0;
+    margin: 0;
+    border-radius: 15px;
+    background-color:rgb(70, 19, 75);
+    overflow: hidden;
+}
+.payslip-header{
+    background-color:rgb(70, 19, 75);
+    color: #ffffff;
+    padding: 18px 20px;
+    margin: 0;
+}
+img{
+    width: 50px;
+    height: auto;
+}
+.img-container{
+  padding-top: 30px;
+  padding-bottom: 20px;
+}
+.payslip-body{
+    background-color:  #fffcf7;
+    padding: 20px 20px 30px 20px;
+}
+
+.payslip-table{
+    width: 100%;
+    text-align: center;
+    border-collapse:collapse ;
+}
+
+.payslip-table td{
+    text-align: left;
+    padding: 3px 0;
+}
+.bold-text{
+    font-weight: bold;
+    font-size: 18px;
+}
+.light-text{
+    font-size: 14px;
+    color: #575c5b;
+}
+footer{
+    text-align: center;
+}

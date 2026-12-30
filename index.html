@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll Management</title>
+    <link rel="icon" type="image/x-icon" href="images/salary.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="css/index.css">
+</head>
+
+<body>
+
+<nav class="navbar bg-1 fg-2">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+        <img src="images/document.png" alt="Payroll logo" width="30" height="24" class="d-inline-block align-text-top">
+        Payroll Manager
+        </a>
+    </div>
+</nav>
+<hr>
+<div class="row row-main">
+    <div class="container">
+        <div class="row">
+
+            <!--Form column-->
+            <div class="col-12 col-lg-7 mb-4lg-0">
+                <form>      
+                    <div class="container input-field">
+                    <h1>Employee pay details</h1>
+
+                    <p>Enter this week's hours and rates. Fields marked * are required.</p>
+
+                    <!--Employee name and ID section-->
+                    <div class="container">
+                        <div class="section-header d-flex align-items-center mb-3 mt-4">
+                            <span class="step-badge">1</span>
+                            <span class="step-title">EMPLOYEE</span>
+                            <span class="step-line"></span>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-8">
+                                <div class="form-field">
+                                    <label for="fieldText" class="form-label">Employee name *</label>
+                                    <input type="text" class="form-control" id="empName" placeholder="e.g. Jane Doe">
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="form-field">
+                                    <label for="fieldText" class="form-label">Employee ID</label>
+                                    <input type="text" class="form-control" id="empId" placeholder="e.g. EMP-104">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--Hours and Rate section-->
+                    <div class="container">
+                        <div class="section-header d-flex align-items-center mb-3 mt-4">
+                            <span class="step-badge">2</span>
+                            <span class="step-title">HOURS &amp; RATES</span>
+                            <span class="step-line"></span>
+                        </div>
+
+                        <div class="row">
+
+                            <div class="col-4">
+                                <div class="form-field">
+                                    <label for="fieldText" class="form-label">Hours worked *</label>
+                                    <div class="input-group">
+                                        <div class="input-group">
+                                            <input type="number" class="form-control" id="hoursWorked" placeholder="40" min="0">
+                                            <span class="input-group-text">hrs</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-4">
+                                <div class="form-field">
+                                    <label for="fieldText" class="form-label">Hourly rate *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">&euro;</span>
+                                        <input type="number" class="form-control" id="hourlyRate" placeholder="18.50" min="0">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-4">
+                                <div class="form-field">
+                                    <label for="fieldText" class="form-label">Overtime(>40hrs)</label>
+                                    <div class="input-group mb-3">
+                                        <select class="form-control" id="inputGroupSelect03">
+                                        <option selected>Choose...</option>
+                                        <option value="1">1.25 x Time and a quarter</option>
+                                        <option value="2">1.5 x Time &amp; a half</option>
+                                        <option value="3">2.0 x Double time </option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                
+                <!--Bonus and Deduction section-->
+                <div class="container">
+                    <div class="section-header d-flex align-items-center mb-3 mt-4">
+                        <span class="step-badge">3</span>
+                        <span class="step-title">BONUS &amp; DEDUCTIONS</span>
+                        <span class="step-line"></span>
+                    </div>
+                    <div class="row">
+
+                        <div class="col-4">
+                            <div class="form-field">
+                                <label for="fieldText" class="form-label">Weekly bonus</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">&euro;</span>
+                                    <input type="number" class="form-control" id="bonus" placeholder="0" min="0">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-4">
+                            <div class="form-field">
+                                <label for="fieldText" class="form-label">Net rate *</label>
+                                <div class="input-group">
+                                    <div class="input-group">
+                                        <input type="number" class="form-control" id="netRate" placeholder="80" min="0">
+                                        <span class="input-group-text">%</span>
+                                        <p>Share of gross taken home(80% * 20% tax)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-4">
+                            <div class="form-field">
+                                <label for="fieldText" class="form-label">Fixed deductions</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">&euro;</span>
+                                    <input type="number" class="form-control" id="fixedDeduction" placeholder="0" min="0">
+                                </div>
+                                <p>Pension, union, etc</p>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="cal-button" id="cal-button">Calculate weekly pay</button>
+                        <input class="btn-solid theme-primary clear-button" type="reset" value="Clear">
+
+                    </div>
+                </div>
+
+            </div>
+                </form>
+            </div>
+
+            <!--Payslip container-->
+            <div class="col-12 col-lg-5">
+                <div class="container output-field">
+                    <div class="payslip-header">
+                        <h2>Payslip</h2>
+                    </div>
+                
+                    <div class="payslip-body">
+                        <!--Empty state-->
+                        <div id="empty-table" class="payslip-table">
+                            <div class=img-container>
+                                <img src="images/pen-to-square-solid-full.svg" alt="empty icon">
+                            </div>
+                            <p class="bold-text">Nothing calculated yet</p>
+                            <p class="light-text">Fill in the details and press Calculate weekly pay</td>
+                        </div>
+                        <table id =payslipTable>
+                        </table>           
+                    </div>
+            
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<footer>&copy;Ai Sugita 2026 </footer>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+<script src="js/index.js"></script>
+</body>
+</html>
